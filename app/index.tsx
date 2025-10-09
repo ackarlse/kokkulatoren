@@ -1,9 +1,11 @@
+import { Link } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { Text, View, StyleSheet } from "react-native"
 export default function Home(){
     return (     
     <View style={styles.container}>
         <Text>Kokkulatoren</Text>
+        <Link href={`recipes`}>Oppskrifter</Link>
         <StatusBar style="auto" />
   </View>
 );
