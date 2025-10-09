@@ -1,18 +1,9 @@
-import { Stack } from "expo-router";
+import { Stack } from 'expo-router';
 
-
-export default function RootLayout(){
-
-    <Stack screenOptions={{
-        headerStyle: {
-          backgroundColor: "#002266",
-        },
-        headerTintColor: "#fff",
-        headerTitleStyle: {
-            fontWeight: "bold",
-          },
-        }}>
-        <Stack.Screen name="index" options={{title: 'Kokkulatoren'}} />
+export default function RootLayout() {
+  return (
+    <Stack>
+      <Stack.Screen name="index" options={{ title: 'Kokkulatoren' }} />
     </Stack>
-
+  );
 }

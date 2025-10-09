@@ -23,6 +23,7 @@ export default function Recipes(){
     return (
         <View style={styles.container}>
             <Link href={`/recipes/2`}>Oppskrift</Link>
+            
         </View>
 )}
 
