@@ -1,4 +1,4 @@
-import { Stack } from 'expo-router';
+import { Slot, Stack } from 'expo-router';
 import { Image } from 'react-native';
 
 
@@ -16,6 +16,7 @@ function LogoTitle() {
 
 export default function RootLayout() {
   return (
+
     <Stack
       screenOptions={{
         headerTitle: () => <LogoTitle />,
@@ -24,5 +25,7 @@ export default function RootLayout() {
     >
       <Stack.Screen name="index" options={{ title: 'Kokkulatoren' }} />
     </Stack>
+
+
   );
 }
