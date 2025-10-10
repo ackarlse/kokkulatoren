@@ -1,5 +1,3 @@
-// app/(admin)/(students)/students.tsx
-
 import React from "react";
 import { View, Text, StyleSheet } from "react-native";
 import { Link, Stack } from "expo-router";
