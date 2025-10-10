@@ -1,7 +1,7 @@
 import { Tabs, useLocalSearchParams } from "expo-router";
-export default function StudentDetailLayout() {
-  //const { id } = useLocalSearchParams();
-  const id = 2;
+export default function RecipeDetailLayout() {
+  const { id } = useLocalSearchParams();
+
   return (
     <Tabs
       screenOptions={{
@@ -20,8 +20,9 @@ export default function StudentDetailLayout() {
           title: "Back",
         }}
       />
+      
       <Tabs.Screen
-        name="index"
+        name="[id]"
         initialParams={{ id }}
         options={{
           title: "View",
@@ -32,7 +33,6 @@ export default function StudentDetailLayout() {
         name="edit"
         options={{
           title: "Edit",
-          href: `/recipes/${id}/edit`,
           headerShown: false,
         }}
       />

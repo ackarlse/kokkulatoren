@@ -1,4 +1,4 @@
 import { Text } from "react-native"
 export default function Delete(){
-    return <Text>Slett Oppskirft</Text>
+    return <Text>Slett Oppskrift</Text>
 }
