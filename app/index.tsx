@@ -3,12 +3,13 @@ import { StatusBar } from "expo-status-bar";
 import { Text, View, StyleSheet } from "react-native"
 export default function Index(){
     return (  
-
     <View style={styles.container}>
         <Text>Kokkulatoren</Text>
         <Link href={`recipe/recipes/2`}>Oppskrifter</Link>
+        <Link href={`users/`}>Brukere</Link>
         <StatusBar style="auto" />
     </View>
+
 );
 }
 
