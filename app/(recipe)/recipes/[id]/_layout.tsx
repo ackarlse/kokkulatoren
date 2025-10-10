@@ -33,6 +33,7 @@ export default function RecipeDetailLayout() {
         name="edit"
         options={{
           title: "Edit",
+          href: `/recipes/${id}/edit`,
           headerShown: false,
         }}
       />
