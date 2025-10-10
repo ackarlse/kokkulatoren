@@ -22,7 +22,9 @@ export default function Recipes(){
 
     return (
         <View style={styles.container}>
-            <Link href={`/recipes/2`}>Oppskrift</Link>
+            {recipe.map(re  =>  <Link  key={re.id}
+            href={`/recipes/${re.name}`}>Oppskrift</Link> )}
+           
             
         </View>
 )}
