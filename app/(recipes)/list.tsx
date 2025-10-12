@@ -8,6 +8,7 @@ export default function Recipes() {
     <View style={styles.container}>
       <Text style={styles.title}>Oppskrifter</Text>
       <Link style={styles.link} href={`/recipes/6`}>Pannekaker</Link>
+      <Link style={styles.link} href={`/recipes/vafler`}>vafler</Link>
     </View>
   );
 }

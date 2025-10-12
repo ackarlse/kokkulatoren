@@ -9,7 +9,7 @@ export default function CustomView() {
     <View>
       <Stack.Screen
         options={{
-          title: `${id}`,
+          title: `${id}..`,
           headerRight: () => (
             // Bruker en link for å navigere til modalen
             // asChild sender linkens props til Pressable
