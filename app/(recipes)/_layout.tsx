@@ -1,6 +1,13 @@
-import { Slot } from "expo-router";
+import { Slot, Tabs } from "expo-router";
 
 export default function RecepieGroupLayout(){
-    return <Slot />
+    return <Tabs>
+        <Tabs.Screen
+        name="back"
+        options={{
+          title: "Back",
+        }}
+      />
+    </Tabs>
 
 }
