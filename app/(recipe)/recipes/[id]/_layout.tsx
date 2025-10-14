@@ -22,17 +22,10 @@ export default function RecipeDetailLayout() {
       />
       
       <Tabs.Screen
-        name="[id]"
-        initialParams={{ id }}
-        options={{
-          title: "View",
-
-        }}
-      />
-      <Tabs.Screen
         name="edit"
         options={{
           title: "Edit",
+          href: `/recipes/${id}/edit`,
           headerShown: false,
         }}
       />
