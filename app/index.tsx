@@ -6,7 +6,7 @@ export default function Index(){
     <View style={styles.container}>
         <Text>Kokkulatoren</Text>
         <Link href={`recipe/recipes/2`}>Oppskrifter</Link>
-        <Link href={`users/`}>Brukere</Link>
+        <Link href={`users/Harald`}>Brukere</Link>
         <StatusBar style="auto" />
     </View>
 
